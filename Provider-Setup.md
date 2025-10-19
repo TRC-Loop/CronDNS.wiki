@@ -1,6 +1,6 @@
 # Table of Contents
-- [STRATO]()
-- [Namecheap]()
+- [STRATO](https://github.com/TRC-Loop/CronDNS/wiki/Provider-Setup#strato)
+- [Namecheap](https://github.com/TRC-Loop/CronDNS/wiki/Provider-Setup#namecheap)
 
 
 # STRATO
@@ -54,3 +54,7 @@
 3. Select 'Namecheap'
 > Password: Your previously generated Dynamic DNS Password (You Copied)
 4. Click 'Done'
+
+# Notes
+
+Is your Provider misssing? Open a [Provider Request](https://github.com/TRC-Loop/CronDNS/issues/new?template=registrar-request.md)
