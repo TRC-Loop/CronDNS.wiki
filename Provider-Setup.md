@@ -12,7 +12,7 @@
 3. Go to 'DNS' on that subdomain
 4. Search for DynDNS and click 'manage'
 5. Enable DynDNS
-6. Create a secure password
+6. Create a secure password (if not done already)
 
 ## 2. CronDNS Setup
 
