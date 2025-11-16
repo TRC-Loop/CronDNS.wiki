@@ -11,5 +11,6 @@
 
 ## Planned
 
-- [Hetzner](https://github.com/TRC-Loop/CronDNS/issues/16)
-- [Mailinabox](https://github.com/TRC-Loop/CronDNS/issues/18)
+- None
+
+Request a Registrar in the [issues](https://github.com/TRC-Loop/issues) tab.
